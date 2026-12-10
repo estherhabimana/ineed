@@ -1,0 +1,16 @@
+{
+    "name": "ineed",
+    "version": "1.0.0",
+    "description": "quick points summary",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "start": "node --env-file=.env server.js",
+        "test:gemini": "node --env-file=.env test-gemini.js"
+    },
+    "engines": {
+        "node": ">=20.6"
+    }
+}
+
+
