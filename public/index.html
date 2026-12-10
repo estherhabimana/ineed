@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ineed</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="favicon.png" type="image/png">
+</head>
+<body>
+    <h1><img src="./favicon.png" alt="I NEED Logo"></h1>
+    <p class="subtitle">Points for tools and knowledge for your task</p>
+    <main>
+        <form id="ask-form" class="ask" novalidate>
+            <h2 class="headertext">I Need</h2>
+            <select id="mode" aria-label="What do you need for your task">
+                <option value="tools">Tools</option>
+                <option value="knowledge">Knowledge</option>
+            </select>
+            <input id="question" type="text" placeholder="To wrap a gift">
+            <button id="send" type="submit">Send</button>
+        </form>
+        <p id="error" class="error" role="alert"></p>
+        <section id="results" class="results" hidden aria-live="polite">
+            <h3 id="results-title"></h3>
+            <div id="controls" class="controls">
+                <label>Show
+                    <select id="filter">
+                        <option value="all">All</option>
+                        <option value="tool">Tools</option>
+                        <option value="material">Materials</option>
+                        <option value="safety">Safety</option>
+                    </select>
+                </label>
+                <label>Sort
+                    <select id="sort">
+                        <option value="priority">Must-haves first</option>
+                        <option value="name">Name A–Z</option>
+                    </select>
+                </label>
+            </div>
+            <p id="progress" class="progress"></p>
+            <ul id="points" class="points"></ul>
+            <p id="empty" class="empty" hidden></p>
+            <p id="warning" class="warning" hidden></p>
+            <button id="follow-up" type="button" class="follow-up" hidden></button>
+            <p id="served-by" class="served-by"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>I Need: short answers by google gem. say no to blocks of un-useful text</p>
+    </footer>
+        
+
+    <!-- our app script -->
+    <script src="app.js"></script>
+
+</body>
+</html>
